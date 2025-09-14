@@ -1,6 +1,3 @@
-Great 👍 thanks for sharing your username.
-Here’s a **personalized README.md** for your repo that includes your GitHub link and instructions for others to use it.
-
 ---
 
 ## README.md
